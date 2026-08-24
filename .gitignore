@@ -1,0 +1,49 @@
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Data
+"True and fake data"/
+True_Fake*/
+*.csv
+*.tsv
+*.zip
+
+# Model artifacts (remove these lines if you WANT to track the trained model/vectorizer)
+*.joblib
+*.pkl
+*.h5
+*.pt
+
+# Environment / secrets
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
